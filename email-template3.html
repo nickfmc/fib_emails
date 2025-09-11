@@ -12,7 +12,7 @@
         body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
         
         /* Email specific styles */
-        .email-container { width: 100%; max-width: 600px; margin: 0 auto; }
+        .email-container { width: 100%; max-width: 640px; margin: 0 auto; }
         .header-bg { background-color: #ffffff; }
         .hero-bg { background-color: #003865; }
         .white-bg { background-color: #ffffff; }
@@ -22,50 +22,57 @@
         /* Typography */
         .header-text { font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; color: #003865; }
         .tagline { font-family: Arial, sans-serif; font-size: 12px; color: #003865; }
-        .eyebrow { font-family: Arial, sans-serif; font-size: 12px; color: #ffffff; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+        .eyebrow { font-family: Arial, sans-serif; font-size: 16px; color: #ffffff; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
         .hero-headline { font-family: Arial, sans-serif; font-size: 28px; color: #ffffff; font-weight: bold; line-height: 1.2; }
         .large-number { font-family: Arial, sans-serif; font-size: 72px; color: #ffffff; font-weight: bold; line-height: 1; }
         .year-subtext { font-family: Arial, sans-serif; font-size: 14px; color: #ffffff; line-height: 1.3; }
         .body-text { font-family: Arial, sans-serif; font-size: 14px; color: #101820; line-height: 1.5; }
         .section-header { font-family: Arial, sans-serif; font-size: 20px; color: #00558c; font-weight: bold; margin-bottom: 15px; }
         .footer-text { font-family: Arial, sans-serif; font-size: 12px; color: #ffffff; line-height: 1.4; }
-        .read-more { font-family: Arial, sans-serif; font-size: 14px; color: #00558c; font-weight: bold; text-decoration: none; }
-        
+        .read-more { font-family: Arial, sans-serif; font-size: 14px; color: #000000; font-weight: bold; text-decoration: none; }
         /* Buttons */
-        .btn { 
+   .btn { 
             display: inline-block; 
-            padding: 12px 24px; 
+            padding: 10px 22px; 
             background-color: #00558c; 
             color: #ffffff !important; 
             text-decoration: none; 
             font-family: Arial, sans-serif; 
             font-size: 14px; 
             font-weight: bold;
-            border: 2px solid #00558c;
             border-radius: 4px;
-        }
-        .btn-outline { 
-            background-color: transparent; 
-            color: #00558c !important; 
-            border: 2px solid #00558c;
         }
         .btn-white { 
             background-color: #ffffff; 
             color: #00558c !important; 
             border: 2px solid #00558c;
         }
+
+         .btn-lightblue { 
+            background-color: #DDE5ED; 
+            color: #00558c !important; 
+            border: 2px solid #00558c;
+        }
+
+        .btn-outline { 
+            background-color: transparent; 
+            color: #00558c !important; 
+            border: 2px solid #00558c;
+        }
+    
         
         /* Images */
-        .circle-img { border-radius: 50%; width: 80px; height: 80px; }
+        .circle-img { border-radius: 50%; width: 160px; height: 160px; }
         .wave-divider { width: 100%; height: auto; display: block; }
         
         /* Responsive */
         @media screen and (max-width: 480px) {
             .email-container { width: 100% !important; }
-            .header-text { font-size: 18px !important; }
+            .header-text { font-size: 20px !important; }
             .hero-headline { font-size: 24px !important; }
             .large-number { font-size: 60px !important; }
             .section-header { font-size: 18px !important; }
+             .headline { font-size: 18px !important; }
             .body-text { font-size: 13px !important; }
         }
     </style>
@@ -86,10 +93,10 @@
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                 <tr>
                                     <td align="left" style="vertical-align: middle;">
-                                        <span class="header-text">FIRST INTERNET BANK</span>
+                                        <img src="./images/firstib-header.png" alt="First Internet Bank Logo" style="max-width: 276px; height: auto; display: block; margin-bottom: 10px;" />
                                     </td>
                                     <td align="right" style="vertical-align: middle;">
-                                        <span class="tagline">More change at more businesses</span>
+                                        <span class="tagline"><a href="#" style="text-decoration: none; color: #101820;">View email in your browser.</a></span>
                                     </td>
                                 </tr>
                             </table>
@@ -118,10 +125,10 @@
                                         <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                             <tr>
                                                 <!-- Stat Section -->
-                                                <td width="50%" style="vertical-align: top; padding-right: 20px;">
-                                                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" class="magenta-bg">
+                                                <td width="50%" style="vertical-align: top; padding-right: 10px;">
+                                                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" class="magenta-bg" style="background-image: url('./images/hotairballoons_purple.png'); background-size: cover; background-position: center; background-repeat: no-repeat; height: 100%;">
                                                         <tr>
-                                                            <td style="padding: 30px 25px; text-align: center;">
+                                                            <td style="padding: 30px 25px; text-align: center; height: 100%; vertical-align: middle;">
                                                                 <div class="large-number">2023</div>
                                                                 <p class="year-subtext">A year that, within the healthcare landscape</p>
                                                             </td>
@@ -129,19 +136,11 @@
                                                     </table>
                                                 </td>
                                                 <!-- Image Section -->
-                                                <td width="50%" style="vertical-align: top; padding-left: 20px;">
+                                                <td width="50%" style="vertical-align: top; padding-left: 10px;">
                                                     <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                                         <tr>
                                                             <td style="position: relative;">
-                                                                <img src="https://via.placeholder.com/250x200/cccccc/666666?text=Healthcare+Professional" alt="Healthcare Professional" style="width: 100%; height: auto; display: block;" />
-                                                                <!-- Overlay text -->
-                                                                <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="position: absolute; bottom: 15px; right: 15px; background-color: rgba(255,255,255,0.9); padding: 8px 12px; border-radius: 4px;">
-                                                                    <tr>
-                                                                        <td>
-                                                                            <span style="font-family: Arial, sans-serif; font-size: 12px; color: #101820; font-weight: bold;">Healthcare Industry Report ✓</span>
-                                                                        </td>
-                                                                    </tr>
-                                                                </table>
+                                                                <img src="./images/newcard.png" alt="Healthcare Professional" style="width: 100%; height: auto; display: block;" />
                                                             </td>
                                                         </tr>
                                                     </table>
@@ -153,13 +152,7 @@
                             </table>
                         </td>
                     </tr>
-                    
-                    <!-- Wave Divider 1 -->
-                    <tr>
-                        <td style="padding: 0;">
-                            <img src="wave.jpg" alt="" class="wave-divider" />
-                        </td>
-                    </tr>
+         
                     
                     <!-- Content Section 1 -->
                     <tr>
@@ -172,7 +165,7 @@
                                 </tr>
                                 <tr>
                                     <td>
-                                        <p class="body-text" style="margin-bottom: 20px;">In vulputate sed diam quis facilisis. Aliquam volutpat sapien et lobortis maximus. Donec eu odio et justo bibendum lectus. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aenean neque ante, congue non condimentum quis, ullamcorper sit amet risus.</p>
+                                        <p class="body-text" style="margin-bottom: 20px; text-align: center;">In vulputate sed diam quis facilisis. Aliquam volutpat sapien et lobortis maximus. Donec eu odio et justo bibendum lectus. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aenean neque ante, congue non condimentum quis, ullamcorper sit amet risus.</p>
                                         
                                         <div style="text-align: center; margin-top: 25px;">
                                             <a href="#" class="btn btn-outline">Learn More</a>
@@ -183,10 +176,10 @@
                         </td>
                     </tr>
                     
-                    <!-- Wave Divider 2 -->
+                   <!-- Decorative Wave Pattern -->
                     <tr>
-                        <td style="padding: 0;">
-                            <img src="wave.jpg" alt="" class="wave-divider" />
+                        <td align="center" valign="top">
+                            <img src="./images/wave_white.png" alt="Background Divider">
                         </td>
                     </tr>
                     
@@ -195,8 +188,8 @@
                         <td class="white-bg" style="padding: 40px 30px;">
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                 <tr>
-                                    <td width="100" style="vertical-align: top; padding-right: 20px; text-align: center;">
-                                        <img src="https://via.placeholder.com/80x80/4c8d2b/ffffff?text=🌍" alt="Global Icon" class="circle-img" style="background-color: #4c8d2b;" />
+                                    <td width="160" style="vertical-align: top; padding-right: 20px; text-align: center;">
+                                        <img width="160" height="160" src="./images/lockup_circle.png" alt="Global Icon" class="circle-img" style="background-color: #4c8d2b;" />
                                     </td>
                                     <td style="vertical-align: top;">
                                         <h3 class="section-header">Lorem getarcu vulputate</h3>
@@ -218,8 +211,8 @@
                                         <p class="body-text" style="margin-bottom: 15px;">Maecenas vitae massa aliquam, pretium nulla in, maximus leo. Praesent ornare lectus ligulla coms quat. Donec tempor quam dui lectus posuere, egestas sagittis lorem faucibus.</p>
                                         <a href="#" class="read-more">Read More &gt;</a>
                                     </td>
-                                    <td width="100" style="vertical-align: top; padding-left: 20px; text-align: center;">
-                                        <img src="https://via.placeholder.com/80x80/4c8d2b/ffffff?text=💰" alt="Money Icon" class="circle-img" style="background-color: #4c8d2b;" />
+                                    <td width="160" style="vertical-align: top; padding-left: 20px; text-align: center;">
+                                        <img src="./images/lockup_circle2.png" alt="Money Icon" class="circle-img" style="background-color: #4c8d2b;" />
                                     </td>
                                 </tr>
                             </table>
@@ -239,7 +232,7 @@
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                 <tr>
                                     <td width="100" style="vertical-align: top; padding-right: 20px; text-align: center;">
-                                        <img src="https://via.placeholder.com/80x80/981e97/ffffff?text=📊" alt="Chart Icon" class="circle-img" style="background-color: #981e97;" />
+                                        <img src="./images/lockup_circle3.png" alt="Chart Icon" class="circle-img" style="background-color: #981e97;" />
                                     </td>
                                     <td style="vertical-align: top;">
                                         <h3 class="section-header">Lorem getarcu vulputate</h3>
@@ -251,51 +244,92 @@
                         </td>
                     </tr>
                     
-                    <!-- Decorative Border -->
+               
+                     <!-- Decorative Border -->
+                                <tr>
+                                    <td style="height: 26px;">
+                                        <img width="640" height="26" src="./images/mural-border.png" alt="Mural Border">
+                                    </td>
+                                </tr>
+                                  <!-- Footer Top Section -->
                     <tr>
-                        <td style="padding: 0;">
+                        <td class="navy-bg" style="padding: 30px 30px 20px 30px;">
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                 <tr>
-                                    <td style="height: 8px; background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #ffeaa7, #fd79a8, #e17055);">
+                                    <td style="vertical-align: top;" width="70%">
+                                        <img src="./images/firstib-logo.png" alt="" style="margin-bottom: 20px;">
+                                        
+                                        <p class="footer-text" style="margin-bottom: 15px;">
+                                            <a style="color:#fff;" href="tel:1-888-873-3424">1-888-873-3424</a> | <a style="color: #fff;" href="mailto:bank@firstib.com">bank@firstib.com</a> | 
+                                            <a href="https://www.linkedin.com/company/first-internet-bank/" style="text-decoration: none; margin-left: 1px;">
+                                                <img src="./images/li.png" alt="LinkedIn" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">
+                                            </a>
+                                            <a href="https://www.instagram.com/firstib/" style="text-decoration: none;">
+                                                <img src="./images/Insta.png" alt="Instagram" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">
+                                            </a>
+                                            <a href="https://www.facebook.com/FirstInternetBank" style="text-decoration: none;">
+                                                <img src="./images/facebook.png" alt="Facebook" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">  
+                                            </a>
+                                        </p>
+                                    </td>
+                                    <td style="vertical-align: top; text-align: right;" width="30%">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin-left: auto;">
+                                            <tr>
+                                                <td style="padding-bottom: 10px;">
+                                                   <a href="#" style="display: block; text-align: center; padding: 10px 23px; background-color: #ffffff; color: #003865; text-decoration: none; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; border-radius: 4px; border: 2px solid #003865;">
+                                                        <img src="./images/apple_icon.png" alt="Apple" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 6px;">
+                                                        App Store
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                <a href="#" class="btn btn-white" style="display: block; text-align: center; padding: 10px 23px; background-color: #ffffff; color: #003865; text-decoration: none; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; border-radius: 4px; border: 2px solid #003865;">
+                                                        <img src="./images/play_icon.png" alt="Google" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 6px;">
+                                                        Play Store
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
                                     </td>
                                 </tr>
                             </table>
                         </td>
                     </tr>
                     
-                    <!-- Footer -->
+                    <!-- Footer Dividing Line -->
                     <tr>
-                        <td class="navy-bg" style="padding: 30px;">
+                        <td class="navy-bg" style="padding: 0 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="height: 1px; background-color: #00A3E0; font-size: 0; line-height: 0;">
+                                        &nbsp;
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer Bottom Section -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 20px 30px 30px 30px;">
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                 <tr>
                                     <td style="vertical-align: top;" width="70%">
-                                        <h3 style="font-family: Arial, sans-serif; font-size: 18px; color: #ffffff; font-weight: bold; margin-bottom: 15px;">FIRST INTERNET BANK</h3>
-                                        
-                                        <p class="footer-text" style="margin-bottom: 15px;">
-                                            1-888-873-3424 | bank@firstib.com | 🌐📱📧📞
-                                        </p>
-                                        
-                                        <p class="footer-text" style="font-size: 11px; line-height: 1.3;">
+                                        <p class="footer-text" style="font-size: 11px; line-height: 1.3; margin-bottom: 10px;">
                                             First Internet Bank of Indiana is a Member FDIC. Equal Housing Opportunity Lender. Corporate Headquarters: 11201 USA Parkway, Fishers, IN 46037<br>
                                             Copyright © 2024 First Internet Bank of Indiana.
                                         </p>
+                                        
+                                        <p class="footer-text" style="font-size: 8px; text-transform: uppercase; letter-spacing: 0.32px;">
+                                            <a href="#" style="color: #ffffff; text-decoration: underline;">Unsubscribe</a> 
+                                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                                            <a href="#" style="color: #ffffff; text-decoration: underline;">Privacy Policy</a>
+                                        </p>
                                     </td>
                                     <td style="vertical-align: top; text-align: right;" width="30%">
-                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0">
-                                            <tr>
-                                                <td style="padding-bottom: 10px;">
-                                                    <a href="#" class="btn" style="display: block; text-align: center; padding: 8px 16px; font-size: 12px;">App Store</a>
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    <a href="#" class="btn btn-white" style="display: block; text-align: center; padding: 8px 16px; font-size: 12px;">Play Store</a>
-                                                </td>
-                                            </tr>
-                                        </table>
-                                        
-                                        <div style="margin-top: 20px; text-align: right;">
-                                            <span class="footer-text">FDIC 🏠 ♿</span>
+                                        <div style="text-align: right;">
+                                            <img src="./images/footer-certification.png" alt="FDIC, Equal Housing Lender, BBB A+ logos ">
                                         </div>
                                     </td>
                                 </tr>

@@ -12,7 +12,7 @@
         body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
         
         /* Email specific styles */
-        .email-container { width: 100%; max-width: 600px; margin: 0 auto; }
+        .email-container { width: 100%; max-width: 640px; margin: 0 auto; }
         .white-bg { background-color: #ffffff; }
         .blue-bg { background-color: #dde5ed; }
         .navy-bg { background-color: #003865; }
@@ -21,7 +21,7 @@
         /* Typography */
         .header-text { font-family: Arial, sans-serif; font-size: 24px; font-weight: bold; color: #00263e; }
         .tagline { font-family: Arial, sans-serif; font-size: 14px; color: #00263e; font-weight: bold; }
-        .newsletter-label { font-family: Arial, sans-serif; font-size: 12px; color: #00558c; font-weight: bold; text-transform: uppercase; }
+        .newsletter-label { font-family: Arial, sans-serif; font-size: 16px; color: #00558c; font-weight: bold; text-transform: uppercase; }
         .headline { font-family: Arial, sans-serif; font-size: 22px; color: #00558c; font-weight: bold; line-height: 1.3; }
         .body-text { font-family: Arial, sans-serif; font-size: 14px; color: #101820; line-height: 1.5; }
     /* Make list markers bold where client supports ::marker */
@@ -31,7 +31,7 @@
     .numbered-marker-bold li { margin-bottom: 2px; }
         .section-header { font-family: Arial, sans-serif; font-size: 18px; color: #00558c; font-weight: bold; margin-bottom: 10px; }
         .footer-text { font-family: Arial, sans-serif; font-size: 12px; color: #ffffff; line-height: 1.4; }
-        .read-more { font-family: Arial, sans-serif; font-size: 14px; color: #00558c; font-weight: bold; text-decoration: none; }
+        .read-more { font-family: Arial, sans-serif; font-size: 14px; color: #000000; font-weight: bold; text-decoration: none; }
     
         .btn { 
             display: inline-block; 
@@ -84,7 +84,7 @@
                     
                     <!-- Newsletter Content -->
                     <tr>
-                        <td class="white-bg" style="padding: 30px;">
+                        <td class="white-bg" style="padding: 25px 40px;">
                             
                             <!-- Newsletter Label -->
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
@@ -185,7 +185,7 @@
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                 <tr>
                                     <td style="height: 26px;">
-                                        <img src="./images/mural-border.png" alt="Mural Border">
+                                        <img width="560" height="26" src="./images/mural-border.png" alt="Mural Border">
                                     </td>
                                 </tr>
                             </table>
@@ -234,43 +234,89 @@
                     <!-- Decorative Border -->
                                 <tr>
                                     <td style="height: 26px;">
-                                        <img src="./images/mural-border.png" alt="Mural Border">
+                                        <img width="640" height="26" src="./images/mural-border.png" alt="Mural Border">
                                     </td>
                                 </tr>
                         
                     
-                    <!-- Footer -->
+                    <!-- Footer Top Section -->
                     <tr>
-                        <td class="navy-bg" style="padding: 30px;">
+                        <td class="navy-bg" style="padding: 30px 30px 20px 30px;">
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
                                 <tr>
                                     <td style="vertical-align: top;" width="70%">
-                                        <img src="./images/firstib-logo.png" alt="">
+                                        <img src="./images/firstib-logo.png" alt="" style="margin-bottom: 20px;">
                                         
                                         <p class="footer-text" style="margin-bottom: 15px;">
-                                            1-888-873-3424 | bank@firstib.com | 🌐📱
-                                        </p>
-                                        
-                                        <p class="footer-text" style="font-size: 11px; line-height: 1.3;">
-                                            First Internet Bank of Indiana is a Member FDIC. Equal Housing Opportunity Lender. Corporate Headquarters: 11201 USA Parkway, Fishers, IN 46037<br>
-                                            Copyright © 2024 First Internet Bank of Indiana.
+                                            <a style="color:#fff;" href="tel:1-888-873-3424">1-888-873-3424</a> | <a style="color: #fff;" href="mailto:bank@firstib.com">bank@firstib.com</a> | 
+                                            <a href="https://www.linkedin.com/company/first-internet-bank/" style="text-decoration: none; margin-left: 1px;">
+                                                <img src="./images/li.png" alt="LinkedIn" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">
+                                            </a>
+                                            <a href="https://www.instagram.com/firstib/" style="text-decoration: none;">
+                                                <img src="./images/Insta.png" alt="Instagram" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">
+                                            </a>
+                                            <a href="https://www.facebook.com/FirstInternetBank" style="text-decoration: none;">
+                                                <img src="./images/facebook.png" alt="Facebook" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">  
+                                            </a>
                                         </p>
                                     </td>
                                     <td style="vertical-align: top; text-align: right;" width="30%">
-                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin-left: auto;">
                                             <tr>
                                                 <td style="padding-bottom: 10px;">
-                                                    <a href="#" class="btn" style="display: block; text-align: center; padding: 8px 16px; font-size: 12px;">App Store</a>
+                                                   <a href="#" style="display: block; text-align: center; padding: 10px 23px; background-color: #ffffff; color: #003865; text-decoration: none; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; border-radius: 4px; border: 2px solid #003865;">
+                                                        <img src="./images/apple_icon.png" alt="Apple" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 6px;">
+                                                        App Store
+                                                    </a>
                                                 </td>
                                             </tr>
                                             <tr>
                                                 <td>
-                                                    <a href="#" class="btn btn-white" style="display: block; text-align: center; padding: 8px 16px; font-size: 12px;">Play Store</a>
+                                                <a href="#" class="btn btn-white" style="display: block; text-align: center; padding: 10px 23px; background-color: #ffffff; color: #003865; text-decoration: none; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; border-radius: 4px; border: 2px solid #003865;">
+                                                        <img src="./images/play_icon.png" alt="Google" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 6px;">
+                                                        Play Store
+                                                    </a>
                                                 </td>
                                             </tr>
                                         </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer Dividing Line -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 0 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="height: 1px; background-color: #00A3E0; font-size: 0; line-height: 0;">
+                                        &nbsp;
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer Bottom Section -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 20px 30px 30px 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="vertical-align: top;" width="70%">
+                                        <p class="footer-text" style="font-size: 11px; line-height: 1.3; margin-bottom: 10px;">
+                                            First Internet Bank of Indiana is a Member FDIC. Equal Housing Opportunity Lender. Corporate Headquarters: 11201 USA Parkway, Fishers, IN 46037<br>
+                                            Copyright © 2024 First Internet Bank of Indiana.
+                                        </p>
                                         
-                                        <div style="margin-top: 20px; text-align: right;">
+                                        <p class="footer-text" style="font-size: 8px; text-transform: uppercase; letter-spacing: 0.32px;">
+                                            <a href="#" style="color: #ffffff; text-decoration: underline;">Unsubscribe</a> 
+                                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                                            <a href="#" style="color: #ffffff; text-decoration: underline;">Privacy Policy</a>
+                                        </p>
+                                    </td>
+                                    <td style="vertical-align: top; text-align: right;" width="30%">
+                                        <div style="text-align: right;">
                                             <img src="./images/footer-certification.png" alt="FDIC, Equal Housing Lender, BBB A+ logos ">
                                         </div>
                                     </td>
