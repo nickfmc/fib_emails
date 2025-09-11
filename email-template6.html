@@ -1,0 +1,339 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <custom name="opencounter" type="tracking"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>First Internet Bank Newsletter</title>
+    <style type="text/css">
+        /* CSS Reset */
+        table, td, div, h1, h2, h3, h4, h5, h6, p { margin: 0; padding: 0; }
+        img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+        table { border-collapse: collapse !important; }
+        body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
+        
+        /* Email specific styles */
+        .email-container { width: 100%; max-width: 640px; margin: 0 auto; }
+        .header-bg { background-color: #ffffff; }
+        .hero-bg { background-color: #003865; }
+        .white-bg { background-color: #ffffff; }
+        .blue-bg { background-color: #dde5ed; }
+        .navy-bg { background-color: #003865; }
+        .red-bg { background-color: #cb333b; }
+        .magenta-bg { background-color: #981e97; }
+        .orange-bg { background-color: #ff9e1b; }
+        .pattern-bg { background: linear-gradient(45deg, #4ecdc4, #45b7d1, #96ceb4, #4ecdc4); }
+        
+        /* Typography */
+        .header-text { font-family: Arial, sans-serif; font-size: 24px; font-weight: bold; color: #00263e; }
+        .tagline { font-family: Arial, sans-serif; font-size: 14px; color: #00263e; font-weight: bold; }
+        .newsletter-label { font-family: Arial, sans-serif; font-size: 16px; color: #00558c; font-weight: bold; text-transform: uppercase; }
+        .headline { font-family: Arial, sans-serif; font-size: 22px; color: #00558c; font-weight: bold; line-height: 1.3; }
+        .eyebrow { font-family: Arial, sans-serif; font-size: 16px; color: #ffffff; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+        .hero-headline { font-family: Arial, sans-serif; font-size: 28px; color: #ffffff; font-weight: bold; line-height: 1.2; }
+        .hero-subtext { font-family: Arial, sans-serif; font-size: 18px; color: #ffffff; line-height: 1.4; }
+        .large-number { font-family: Arial, sans-serif; font-size: 72px; color: #ffffff; font-weight: bold; line-height: 1; }
+        .year-subtext { font-family: Arial, sans-serif; font-size: 14px; color: #ffffff; line-height: 1.3; }
+        .imagine-text { font-family: Arial, sans-serif; font-size: 18px; color: #ffffff; font-weight: bold; text-transform: uppercase; }
+        .body-text { font-family: Arial, sans-serif; font-size: 14px; color: #101820; line-height: 1.5; }
+        .section-header { font-family: Arial, sans-serif; font-size: 24px; color: #00558c; font-weight: bold; margin-bottom: 10px; }
+        .footer-text { font-family: Arial, sans-serif; font-size: 12px; color: #ffffff; line-height: 1.4; }
+        .orange-header { font-family: Arial, sans-serif; font-size: 24px; color: #ffffff; font-weight: bold; margin-bottom: 15px; }
+        .orange-subheader { font-family: Arial, sans-serif; font-size: 14px; color: #101820; font-weight: bold; text-transform: uppercase; margin-bottom: 10px; }
+        .orange-text { font-family: Arial, sans-serif; font-size: 14px; color: #101820; line-height: 1.4; }
+        .read-more { font-family: Arial, sans-serif; font-size: 14px; color: #000000; font-weight: bold; text-decoration: none; }
+        
+        /* Make list markers bold where client supports ::marker */
+        .body-text li::marker { font-weight: 700; }
+        /* Fallback styling for manual numbered lists */
+        .numbered-marker-bold { list-style: none; padding-left: 0; margin: 15px 0; }
+        .numbered-marker-bold li { margin-bottom: 2px; }
+        
+        /* Buttons */
+        .btn { 
+            display: inline-block; 
+            padding: 10px 22px; 
+            background-color: #00558c; 
+            color: #ffffff !important; 
+            text-decoration: none; 
+            font-family: Arial, sans-serif; 
+            font-size: 14px; 
+            font-weight: bold;
+            border-radius: 4px;
+        }
+        .btn-blue { 
+            background-color: #00558c; 
+            color: #ffffff !important; 
+            border: 2px solid #00558c;
+        }
+        .btn-white { 
+            background-color: #ffffff; 
+            color: #00558c !important; 
+            border: 2px solid #00558c;
+        }
+        .btn-lightblue { 
+            background-color: #DDE5ED; 
+            color: #00558c !important; 
+            border: 2px solid #00558c;
+        }
+        .btn-outline { 
+            background-color: transparent; 
+            color: #00558c !important; 
+            border: 2px solid #00558c;
+        }
+        
+        /* Images */
+        .circle-img { border-radius: 50%; width: 160px; height: 160px; }
+        .wave-divider { width: 100%; height: auto; display: block; }
+        .pattern-overlay { position: relative; }
+        
+        /* Responsive */
+        @media screen and (max-width: 480px) {
+            .email-container { width: 100% !important; }
+            .header-text { font-size: 20px !important; }
+            .headline { font-size: 18px !important; }
+            .hero-headline { font-size: 24px !important; }
+            .large-number { font-size: 60px !important; }
+            .section-header { font-size: 18px !important; }
+            .body-text { font-size: 13px !important; }
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f4f4;">
+    
+    <!-- Main Container -->
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #f4f4f4;">
+        <tr>
+            <td align="center" style="padding: 20px 0;">
+                
+                <!-- Email Container -->
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" class="email-container" style="background-color: #ffffff;">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td class="header-bg" style="padding: 20px 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td align="left" style="vertical-align: middle;">
+                                        <img src="./images/firstib-header.png" alt="First Internet Bank Logo" style="max-width: 276px; height: auto; display: block; margin-bottom: 10px;" />
+                                    </td>
+                                    <td align="right" style="vertical-align: middle;">
+                                        <span class="tagline"><a href="#" style="text-decoration: none; color: #101820;">View email in your browser.</a></span>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Hero Section -->
+                    <tr>
+                        <td class="hero-bg" style="padding: 40px 30px; text-align: center;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <!-- Eyebrow -->
+                                <tr>
+                                    <td style="padding-bottom: 15px; text-align: center;">
+                                        <span class="eyebrow">EYEBROW HEADER</span>
+                                    </td>
+                                </tr>
+                                <!-- Headline -->
+                                <tr>
+                                    <td style="padding-bottom: 20px; text-align: center;">
+                                        <h1 class="hero-headline">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h1>
+                                    </td>
+                                </tr>
+                                <!-- Subtext -->
+                                <tr>
+                                    <td style="padding-bottom: 25px; text-align: center;">
+                                        <p class="hero-subtext">Quisque ante sapien, bibendum a mollis a, vulputate sit amet libero. In hac habitasse platea dictumst aenean.</p>
+                                    </td>
+                                </tr>
+                                <!-- Button -->
+                                <tr>
+                                    <td style="text-align: center;">
+                                        <a href="#" class="btn">Learn More</a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Pattern Section with IMAGINE MORE -->
+                    <tr>
+                        <td style="position: relative; padding: 0;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="background: linear-gradient(45deg, #4ecdc4 0%, #45b7d1 25%, #96ceb4 50%, #4ecdc4 75%, #45b7d1 100%); background-size: 20px 20px; position: relative; height: 120px;">
+                                        <!-- Pattern background with dots -->
+                                        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.3) 2px, transparent 2px); background-size: 15px 15px;"></div>
+                                        
+                                        <!-- IMAGINE MORE text positioned -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="position: absolute; bottom: 15px; right: 30px; background-color: rgba(0,0,0,0.7); padding: 8px 15px; border-radius: 4px;">
+                                            <tr>
+                                                <td>
+                                                    <span class="imagine-text" style="color: #ffffff;">IMAGINE MORE</span>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Content Section 1 -->
+                    <tr>
+                        <td class="white-bg" style="padding: 40px 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td>
+                                        <h2 class="section-header">Lorem ipsum header</h2>
+                                        
+                                        <p class="body-text" style="margin-bottom: 15px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tempus ornare lacus, nec imperdiet nibh faucibus eget. Curabitur erat felis, efficitur sit amet urna sed, rutrum porttitor felis. Mauris porttitor, nulla non volutpat gravida, est nunc sagittis dui, venenatis malesuada nisi velit ac tellus. Ut dictum nibh magna, eget rutrum odio vestibulum et.</p>
+                                        
+                                        <ul class="body-text" style="margin: 15px 0; padding-left: 20px;">
+                                            <li style="margin-bottom: 8px;">Integer tempor auctor magna nec vehicula</li>
+                                            <li style="margin-bottom: 8px;">Phasellus rhoncus ipsum id ipsum euismod eleifend</li>
+                                        </ul>
+                                        
+                                        <p class="body-text" style="margin-bottom: 20px;">Quisque euismod metus nec interdum consequat. Aliquam in varius diam. Aliquam enim augue, volutpat eget metus nec, maximus sollicitudin.</p>
+                                        
+                                        <div style="text-align: center;">
+                                            <a href="#" class="btn btn-blue">Learn More</a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Content Section 2 with Image -->
+                    <tr>
+                        <td class="white-bg" style="padding: 0 30px 40px 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td width="60%" style="vertical-align: top; padding-right: 20px;">
+                                        <h2 class="section-header">Lorem ipsum header</h2>
+                                        <p class="body-text" style="margin-bottom: 15px;">Maecenas vitae massa aliquam, pretium nulla in, maximus leo. Praesent ornare luctus ligula ac consequat. Donec tempor quam quis lectus posuere, egestas sagittis lorem faucibus.</p>
+                                    </td>
+                                    <td width="40%" style="vertical-align: top; padding-left: 20px;">
+                                        <img src="./images/WomanHappy_FooterGraphic.png" alt="Happy Woman with Colorful Graphics" style="width: 100%; height: auto; display: block; border-radius: 8px;" />
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- What's Next Section -->
+                    <tr>
+                        <td class="orange-bg" style="padding: 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td>
+                                        <h2 class="orange-header">What's Next</h2>
+                                        
+                                        <h3 class="orange-subheader">ALIQUAM IN TINCIDUNT SEM</h3>
+                                        <p class="orange-text" style="margin-bottom: 15px;">Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aenean neque ante. Praesent quis risus nisl. <a href="#" class="read-more">Read More ></a></p>
+                                        
+                                        <h3 class="orange-subheader">NAM NON VEHICULA TORTOR</h3>
+                                        <p class="orange-text">Mauris vehicula semper tortor, sed congue nulla pharetra at. Praesent quis risus nisl. In ut eleifend quam, quis eleifend neque. <a href="#" class="read-more">Read More ></a></p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                             <!-- Footer Top Section -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 30px 30px 20px 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="vertical-align: top;" width="70%">
+                                        <img src="./images/firstib-logo.png" alt="" style="margin-bottom: 20px;">
+                                        
+                                        <p class="footer-text" style="margin-bottom: 15px;">
+                                            <a style="color:#fff;" href="tel:1-888-873-3424">1-888-873-3424</a> | <a style="color: #fff;" href="mailto:bank@firstib.com">bank@firstib.com</a> | 
+                                            <a href="https://www.linkedin.com/company/first-internet-bank/" style="text-decoration: none; margin-left: 1px;">
+                                                <img src="./images/li.png" alt="LinkedIn" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">
+                                            </a>
+                                            <a href="https://www.instagram.com/firstib/" style="text-decoration: none;">
+                                                <img src="./images/Insta.png" alt="Instagram" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">
+                                            </a>
+                                            <a href="https://www.facebook.com/FirstInternetBank" style="text-decoration: none;">
+                                                <img src="./images/facebook.png" alt="Facebook" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">  
+                                            </a>
+                                        </p>
+                                    </td>
+                                    <td style="vertical-align: top; text-align: right;" width="30%">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin-left: auto;">
+                                            <tr>
+                                                <td style="padding-bottom: 10px;">
+                                                   <a href="#" style="display: block; text-align: center; padding: 10px 23px; background-color: #ffffff; color: #003865; text-decoration: none; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; border-radius: 4px; border: 2px solid #003865;">
+                                                        <img src="./images/apple_icon.png" alt="Apple" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 6px;">
+                                                        App Store
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                <a href="#" class="btn btn-white" style="display: block; text-align: center; padding: 10px 23px; background-color: #ffffff; color: #003865; text-decoration: none; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; border-radius: 4px; border: 2px solid #003865;">
+                                                        <img src="./images/play_icon.png" alt="Google" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 6px;">
+                                                        Play Store
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer Dividing Line -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 0 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="height: 1px; background-color: #00A3E0; font-size: 0; line-height: 0;">
+                                        &nbsp;
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer Bottom Section -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 20px 30px 30px 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="vertical-align: top;" width="70%">
+                                        <p class="footer-text" style="font-size: 11px; line-height: 1.3; margin-bottom: 10px;">
+                                            First Internet Bank of Indiana is a Member FDIC. Equal Housing Opportunity Lender. Corporate Headquarters: 11201 USA Parkway, Fishers, IN 46037<br>
+                                            Copyright © 2024 First Internet Bank of Indiana.
+                                        </p>
+                                        
+                                        <p class="footer-text" style="font-size: 8px; text-transform: uppercase; letter-spacing: 0.32px;">
+                                            <a href="%%unsub_center_url%%" style="color: #ffffff; text-decoration: underline;">Unsubscribe</a> 
+                                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                                            <a href="#" style="color: #ffffff; text-decoration: underline;">Privacy Policy</a>
+                                        </p>
+                                    </td>
+                                    <td style="vertical-align: top; text-align: right;" width="30%">
+                                        <div style="text-align: right;">
+                                            <img src="./images/footer-certification.png" alt="FDIC, Equal Housing Lender, BBB A+ logos ">
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                </table>
+                
+            </td>
+        </tr>
+    </table>
+    
+</body>
+</html>

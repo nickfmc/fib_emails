@@ -1,6 +1,7 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
+    <custom name="opencounter" type="tracking"/>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>First Internet Bank Newsletter</title>
@@ -108,9 +109,18 @@
                 <!-- Email Container -->
                 <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" class="email-container" style="background-color: #ffffff;">
                     
+                    <!-- View in Browser Link -->
+                    <tr>
+                        <td style="background-color: #ffffff; padding: 15px 60px 0 20px; text-align: right;">
+                            <p style="font-family: Arial, sans-serif; font-size: 12px;margin: 0;">
+                                <a href="%%view_email_url%%" style="color: #101820; text-decoration: none;">View email in your browser</a>
+                            </p>
+                        </td>
+                    </tr>
+                    
                     <!-- Header -->
                     <tr>
-                        <td class="header-bg" style="padding-top:20px; text-align: center;">
+                        <td class="header-bg" style="padding-top:10px; text-align: center;">
                             <img src="./images/Header_Idea3.png" alt="">
                         </td>
                     </tr>
@@ -343,7 +353,7 @@
                                         </p>
                                         
                                         <p class="footer-text" style="font-size: 8px; text-transform: uppercase; letter-spacing: 0.32px;">
-                                            <a href="#" style="color: #ffffff; text-decoration: underline;">Unsubscribe</a> 
+                                            <a href="%%unsub_center_url%%" style="color: #ffffff; text-decoration: underline;">Unsubscribe</a> 
                                             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
                                             <a href="#" style="color: #ffffff; text-decoration: underline;">Privacy Policy</a>
                                         </p>
