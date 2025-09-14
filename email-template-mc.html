@@ -1,0 +1,370 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <custom name="opencounter" type="tracking"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>%%subject%% - First Internet Bank Newsletter</title>
+    
+   <style type="text/css">
+        /* CSS Reset */
+        table, td, div, h1, h2, h3, h4, h5, h6, p { margin: 0; padding: 0; }
+        img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+        table { border-collapse: collapse !important; }
+        body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; }
+        
+        /* Email specific styles */
+        .email-container { width: 100%; max-width: 640px; margin: 0 auto; }
+        .header-bg { background-color: #ffffff; }
+        .hero-bg { background-color: #003865; }
+        .white-bg { background-color: #ffffff; }
+        .blue-bg { background-color: #dde5ed; }
+        .navy-bg { background-color: #003865; }
+        .red-bg { background-color: #cb333b; }
+        .magenta-bg { background-color: #981e97; }
+        .orange-bg { background-color: #ff9e1b; }
+        .pattern-bg { background: linear-gradient(45deg, #4ecdc4, #45b7d1, #96ceb4, #4ecdc4); }
+        
+        /* Typography */
+        .header-text { font-family: Arial, sans-serif; font-size: 24px; font-weight: bold; color: #00263e; }
+        .tagline { font-family: Arial, sans-serif; font-size: 14px; color: #00263e; font-weight: bold; }
+        .newsletter-label { font-family: Arial, sans-serif; font-size: 16px; color: #00558c; font-weight: bold; text-transform: uppercase; }
+        .headline { font-family: Arial, sans-serif; font-size: 22px; color: #00558c; font-weight: bold; line-height: 1.3; }
+        .eyebrow { font-family: Arial, sans-serif; font-size: 16px; color: #ffffff; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+        .hero-headline { font-family: Arial, sans-serif; font-size: 28px; color: #ffffff; font-weight: bold; line-height: 1.2; }
+        .hero-subtext { font-family: Arial, sans-serif; font-size: 18px; color: #ffffff; line-height: 1.4; }
+        .large-number { font-family: Arial, sans-serif; font-size: 72px; color: #ffffff; font-weight: bold; line-height: 1; }
+        .year-subtext { font-family: Arial, sans-serif; font-size: 14px; color: #ffffff; line-height: 1.3; }
+        .imagine-text { font-family: Arial, sans-serif; font-size: 18px; color: #ffffff; font-weight: bold; text-transform: uppercase; }
+        .body-text { font-family: Arial, sans-serif; font-size: 14px; color: #101820; line-height: 1.5; }
+        .section-header { font-family: Arial, sans-serif; font-size: 24px; color: #00558c; font-weight: bold; margin-bottom: 10px; }
+        .footer-text { font-family: Arial, sans-serif; font-size: 12px; color: #ffffff; line-height: 1.4; }
+        .orange-header { font-family: Arial, sans-serif; font-size: 24px; color: #ffffff; font-weight: bold; margin-bottom: 15px; }
+        .orange-subheader { font-family: Arial, sans-serif; font-size: 14px; color: #101820; font-weight: bold; text-transform: uppercase; margin-bottom: 10px; }
+        .orange-text { font-family: Arial, sans-serif; font-size: 14px; color: #101820; line-height: 1.4; }
+        .read-more { font-family: Arial, sans-serif; font-size: 14px; color: #000000; font-weight: bold; text-decoration: none; }
+        
+        /* Make list markers bold where client supports ::marker */
+        .body-text li::marker { font-weight: 700; }
+        /* Fallback styling for manual numbered lists */
+        .numbered-marker-bold { list-style: none; padding-left: 0; margin: 15px 0; }
+        .numbered-marker-bold li { margin-bottom: 2px; }
+        
+        /* Buttons */
+        .btn { 
+            display: inline-block; 
+            padding: 10px 22px; 
+            background-color: #00558c; 
+            color: #ffffff !important; 
+            text-decoration: none; 
+            font-family: Arial, sans-serif; 
+            font-size: 14px; 
+            font-weight: bold;
+            border-radius: 4px;
+        }
+        .btn-blue { 
+            background-color: #00558c; 
+            color: #ffffff !important; 
+            border: 2px solid #00558c;
+        }
+        .btn-white { 
+            background-color: #ffffff; 
+            color: #00558c !important; 
+            border: 2px solid #00558c;
+        }
+        .btn-lightblue { 
+            background-color: #DDE5ED; 
+            color: #00558c !important; 
+            border: 2px solid #00558c;
+        }
+        .btn-outline { 
+            background-color: transparent; 
+            color: #00558c !important; 
+            border: 2px solid #00558c;
+        }
+        
+        /* Images */
+        .circle-img { border-radius: 50%; width: 160px; height: 160px; }
+        .wave-divider { width: 100%; height: auto; display: block; }
+        .pattern-overlay { position: relative; }
+        
+        /* Responsive */
+        @media screen and (max-width: 480px) {
+            .email-container { width: 100% !important; }
+            .header-text { font-size: 20px !important; }
+            .headline { font-size: 18px !important; }
+            .hero-headline { font-size: 24px !important; }
+            .large-number { font-size: 60px !important; }
+            .section-header { font-size: 18px !important; }
+            .body-text { font-size: 13px !important; }
+        }
+    </style>
+</head>
+
+<body style="margin:0; padding:0; background-color:#f6f6f6; font-family: Helvetica, Arial, sans-serif;">
+    <table border="0" cellpadding="0" cellspacing="0" id="backgroundTable" style="margin:0; padding:0; width:100%; line-height:100%;">
+        <tr>
+            <td align="center" valign="top" style="background-color:#f6f6f6;">
+                
+                <!-- Pre-header Text (Hidden but shows in preview) -->
+                <div style="display: none; font-size: 1px; color: #f6f6f6; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden;">
+                    <contentarea name="PreheaderText">First Internet Bank Newsletter - View in browser</contentarea>
+                </div>
+                
+                <!-- Wrapper Table -->
+                <table border="0" cellpadding="0" cellspacing="0" class="wrapper" style="width:640px; background-color:#ffffff;">
+                    
+                    <!-- Header Row -->
+                    <tr>
+                        <td align="center" valign="top">
+                            <table border="0" cellpadding="0" cellspacing="0" style="width:100%;">
+                                <tr>
+                                    <td style="background-color:#003865; padding:5px 0; text-align:right;">
+                                        <table border="0" cellpadding="0" cellspacing="0" style="width:100%;">
+                                            <tr>
+                                                <td style="padding:0 25px; text-align:right;">
+                                                    <a href="%%view_email_url%%" style="color:#ffffff; font-family:Helvetica, Arial, sans-serif; font-size:8px; text-decoration:none;">
+                                                        View email in your browser.
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Logo Section -->
+                    <tr>
+                        <td align="center" valign="top" style="padding:0; background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);">
+                            <table border="0" cellpadding="0" cellspacing="0" style="width:100%;">
+                                <tr>
+                                    <td align="center">
+                                        <contentarea name="HeaderImage">
+                                            <img src="./images/Header_Email1.png" 
+                                                 alt="First Internet Bank" 
+                                                 style="display:block; width:640px; height:149px; max-width:100%;" />
+                                        </contentarea>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Main Headline -->
+                    <tr>
+                        <td align="left" valign="top" style="padding:20px 40px 10px 40px;">
+                            <contentarea name="MainHeadline">
+                                <h1 style="color:#00558C; font-family:Helvetica, Arial, sans-serif; font-size:28px; font-weight:bold; line-height:38px; margin:0; text-align:left;">
+                                    Lorem ipsum dolor sit ametrumme consectetur adipiscing elit.
+                                </h1>
+                            </contentarea>
+                        </td>
+                    </tr>
+                    
+                    <!-- Main Content Section -->
+                    <tr>
+                        <td align="center" valign="top" style="padding:0 40px 20px 40px;">
+                            <table border="0" cellpadding="0" cellspacing="0" style="width:100%;">
+                                <tr>
+                                    <td style="color:#243550; font-family:Helvetica, Arial, sans-serif; font-size:16px; line-height:24px; text-align:left;">
+                                        <contentarea name="MainContent">
+                                            <p style="margin:0 0 16px 0;">
+                                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec tempus ornare lacus, nec imperdiet nibh faucibus eget. Curabitur erat felis, efficitur sit amet urna sed, rutrum porttitor felis. Mauris porttitor, nulla non volutpat gravida, est nunc sagittis dui, venenatis malesuada nisi velit ac tellus. Ut dictum nibh magna, eget rutrum odio vestibulum et.
+                                            </p>
+                                            <ul style="margin:0 0 16px 0; padding-left:20px;">
+                                                <li style="margin-bottom:8px;">Integer tempor auctor magna nec vehicula</li>
+                                                <li style="margin-bottom:8px;">Phasellus rhoncus ipsum id ipsum euismod eleifend</li>
+                                                <li style="margin-bottom:8px;">In eu rutrum diam, et auctor nisi</li>
+                                                <li style="margin-bottom:0;">Suspendisse id rhoncus diam, vitae luctus dolor</li>
+                                            </ul>
+                                            <p style="margin:0;">
+                                                Quisque euismod metus nec interdum consequat. Aliquam in varius diam. Aliquam enim augue, volutpat eget metus nec, maximus sollicitudin.
+                                            </p>
+                                        </contentarea>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Call to Action Button -->
+                    <tr>
+                        <td align="left" valign="top" style="padding:0 40px 30px 40px;">
+                            <table border="0" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td align="center" style="border:2px solid #00558c; border-radius:4px;">
+                                        <contentarea name="CallToActionButton">
+                                            <a href="#" style="background-color:transparent; border:none; color:#00558c; display:inline-block; font-family:Helvetica, Arial, sans-serif; font-size:16px; font-weight:bold; letter-spacing:0.32px; line-height:22px; padding:8px 24px; text-align:center; text-decoration:none; text-transform:uppercase;">
+                                                Learn More
+                                            </a>
+                                        </contentarea>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Blue Card Section -->
+                    <tr>
+                        <td align="center" valign="top" style="padding:20px 40px; background: #DDE5ED;">
+                            <table border="0" cellpadding="0" cellspacing="0" style="width:100%; background-color:#ffffff; border-radius:6px;">
+                                <tr>
+                                    <td style="padding:30px; text-align:left;">
+                                        <contentarea name="CardSection">
+                                            <img src="./images/lockup_circle3.png" 
+                                                 alt="Innovation Icon" 
+                                                 style="width:60px; height:60px; margin-bottom:20px; display:block;" />
+                                            
+                                            <h3 style="color:#00558c; font-family:Helvetica, Arial, sans-serif; font-size:20px; font-weight:bold; line-height:28px; margin:0 0 10px 0;">
+                                                Lorem ipsum header
+                                            </h3>
+                                            
+                                            <p style="color:#243550; font-family:Helvetica, Arial, sans-serif; font-size:14px; line-height:20px; margin:0;">
+                                                Even in a steady industry, conversations move fast. Our healthcare experts analyzed trending conversations to help brands better tell their stories.
+                                            </p>
+                                        </contentarea>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Decorative Wave Pattern -->
+                    <tr>
+                        <td align="center" valign="top">
+                            <img src="./images/wave_grey.png" alt="Background Divider">
+                        </td>
+                    </tr>
+                    
+                    <!-- Final Section -->
+                    <tr>
+                        <td align="center" valign="top" style="padding:40px; background: #F6F6F6;">
+                            <contentarea name="FinalSection">
+                                <h2 style="color:#00558c; font-family:Helvetica, Arial, sans-serif; font-size:32px; font-weight:bold; line-height:44px; margin:0 0 15px 0; text-align:center;">
+                                    Lorem ipsum header
+                                </h2>
+                                <p style="color:#101820; font-family:Helvetica, Arial, sans-serif; font-size:20px; line-height:28px; margin:0 0 10px 0; text-align:center; font-weight:bold;">
+                                    Mauris vestibulum, tortor quis congue convallis, magna magna consectet ohutabhil.
+                                </p>
+                                <p style="color:#101820; font-family:Helvetica, Arial, sans-serif; font-size:16px; line-height:24px; margin:0; text-align:center;">
+                                    <a style="color: #000; text-decoration: none;" href="#" class=""><strong>Learn More &gt;</strong></a>
+                                </p>
+                            </contentarea>
+                        </td>
+                    </tr>
+                    
+                    <!-- Disclosure -->
+                    <tr>
+                        <td align="center" valign="top" style="background: #F6F6F6; padding:30px 40px 20px 40px; border-top:1px solid #d0d3d4;">
+                            <contentarea name="Disclosure">
+                                <p style="color:#101820; font-family:Helvetica, Arial, sans-serif; font-size:8px; font-style:italic; line-height:14px; margin:0; text-align:left;">
+                                    Disclosure copy: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ac vulputate dolor. Duis imperdiet erat elit, id sagittis felis pulvinar in. Suspendisse et ligula nibh. Vestibulum arcu magna, blandit et nisi ut, imperdiet cursus risus. Etiam eu risus eu tellus imperdiet mattis. Fusce vitae laoreet augue, nec posuere mauris. Sed sit amet neque lectus. Sed rhoncus viverra aliquet. Suspendisse potenti. Fusce eget erat auctor, hendrerit libero et, porta ligula. Proin fringilla lectus erat, egestas cursus erat viverra vitae.
+                                </p>
+                            </contentarea>
+                        </td>
+                    </tr>
+                    
+                    <!-- Decorative Border -->
+                    <tr>
+                        <td style="height: 26px;">
+                            <img width="640" height="26" src="./images/mural-border.png" alt="Mural Border">
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer Top Section -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 30px 30px 20px 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="vertical-align: top;" width="70%">
+                                        <img src="./images/firstib-logo.png" alt="" style="margin-bottom: 20px;">
+                                        
+                                        <p class="footer-text" style="margin-bottom: 15px;">
+                                            <a style="color:#fff;" href="tel:1-888-873-3424">1-888-873-3424</a> | <a style="color: #fff;" href="mailto:bank@firstib.com">bank@firstib.com</a> | 
+                                            <a href="https://www.linkedin.com/company/first-internet-bank/" style="text-decoration: none; margin-left: 1px;">
+                                                <img src="./images/li.png" alt="LinkedIn" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">
+                                            </a>
+                                            <a href="https://www.instagram.com/firstib/" style="text-decoration: none;">
+                                                <img src="./images/Insta.png" alt="Instagram" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">
+                                            </a>
+                                            <a href="https://www.facebook.com/FirstInternetBank" style="text-decoration: none;">
+                                                <img src="./images/facebook.png" alt="Facebook" style="width: 15px; height: 15px; vertical-align: middle; margin: 0 2px;">  
+                                            </a>
+                                        </p>
+                                    </td>
+                                    <td style="vertical-align: top; text-align: right;" width="30%">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin-left: auto;">
+                                            <tr>
+                                                <td style="padding-bottom: 10px;">
+                                                   <a href="#" style="display: block; text-align: center; padding: 10px 23px; background-color: #ffffff; color: #003865; text-decoration: none; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; border-radius: 4px; border: 2px solid #003865;">
+                                                        <img src="./images/apple_icon.png" alt="Apple" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 6px;">
+                                                        App Store
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                <a href="#" class="btn btn-white" style="display: block; text-align: center; padding: 10px 23px; background-color: #ffffff; color: #003865; text-decoration: none; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; border-radius: 4px; border: 2px solid #003865;">
+                                                        <img src="./images/play_icon.png" alt="Google" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 6px;">
+                                                        Play Store
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer Dividing Line -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 0 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="height: 1px; background-color: #00A3E0; font-size: 0; line-height: 0;">
+                                        &nbsp;
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer Bottom Section -->
+                    <tr>
+                        <td class="navy-bg" style="padding: 20px 30px 30px 30px;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="vertical-align: top;" width="70%">
+                                        <p class="footer-text" style="font-size: 11px; line-height: 1.3; margin-bottom: 10px;">
+                                            First Internet Bank of Indiana is a Member FDIC. Equal Housing Opportunity Lender. Corporate Headquarters: 11201 USA Parkway, Fishers, IN 46037<br>
+                                            Copyright © 2024 First Internet Bank of Indiana.
+                                        </p>
+                                        
+                                        <p class="footer-text" style="font-size: 8px; text-transform: uppercase; letter-spacing: 0.32px;">
+                                            <a href="%%unsub_center_url%%" style="color: #ffffff; text-decoration: underline;">Unsubscribe</a> 
+                                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+                                            <a href="#" style="color: #ffffff; text-decoration: underline;">Privacy Policy</a>
+                                        </p>
+                                    </td>
+                                    <td style="vertical-align: top; text-align: right;" width="30%">
+                                        <div style="text-align: right;">
+                                            <img src="./images/footer-certification.png" alt="FDIC, Equal Housing Lender, BBB A+ logos ">
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                </table>
+                <!-- End Wrapper Table -->
+                
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
